@@ -32,10 +32,10 @@
     "ingest": "tsx scripts/ingest.ts"
   },
   "devDependencies": {
-    "tsx": "^4.19.2",
-    "@supabase/supabase-js": "^2.49.4",
-    "prettier": "^3.4.2",
-    "supabase": "^2.20.5"
+    "tsx": "^4.23.12",
+    "@supabase/supabase-js": "^2.112.3",
+    "prettier": "^3.9.6",
+    "supabase": "^2.113.0"
   },
   "overrides": {
     "next": {
